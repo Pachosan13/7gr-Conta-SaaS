@@ -37,7 +37,7 @@ export const Header = () => {
             className="flex items-center space-x-2 px-4 py-2 text-slate7g hover:text-bean hover:bg-off rounded-2xl transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2"
           >
             <LogOut size={18} />
-            <span>Cerrar sesión</span>
+            <span>Cerrar sesión 1</span>
           </button>
         </div>
       </div>
